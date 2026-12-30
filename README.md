@@ -11,7 +11,7 @@ The dashboard transforms loan data into meaningful visual insights to support da
 - Power Query
 - DAX
 
-## Dashboard Modules
+## Dashboard Preview
 
 ### 1. Loan Default & Overview
 - Loan amount analysis by loan purpose.
@@ -33,7 +33,7 @@ The dashboard transforms loan data into meaningful visual insights to support da
 - Year-to-Date (YTD) loan analysis.
 - Loan trends across credit score and marital status.
 
-## Key Skills Demonstrated
+## Key Insights
 - Data Analysis
 - Data Cleaning & Transformation
 - Data Visualization
